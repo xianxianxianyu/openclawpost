@@ -1,0 +1,8 @@
+data/blog_monitor/cookies.json
+data/blog_monitor/state.json
+data/blog_monitor/chrome_*_profile/
+data/blog_monitor/zhihu_auth_profile/
+articles/
+artifacts/
+__pycache__/
+*.pyc

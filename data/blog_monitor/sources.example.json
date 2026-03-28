@@ -1,0 +1,14 @@
+{
+  "sources": [
+    {
+      "id": "zhihu_example_posts",
+      "name": "Zhihu Example User Posts",
+      "platform": "zhihu",
+      "url": "https://www.zhihu.com/people/YOUR_URL_TOKEN/posts",
+      "enabled": true,
+      "check_mode": "list_only",
+      "list_strategy": "playwright",
+      "dedupe_key": "canonical_url"
+    }
+  ]
+}
